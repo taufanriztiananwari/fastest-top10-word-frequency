@@ -3,7 +3,9 @@
 Entry for the make.fun bounty:
 https://make.fun/bounty/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636
 
-`main.mjs` reads lowercase ASCII words (a-z, whitespace separated) and
+`main.ts` (the entrypoint the grader runs; `main.mjs` is an identical
+copy for the brief's sample command) reads lowercase ASCII words
+(a-z, whitespace separated) and
 writes the top 10 most frequent words as `<word> <count>`, sorted by
 count descending, then word lexicographically ascending. Fewer than 10
 distinct words: all of them are output.
